@@ -35,7 +35,7 @@ Dans cette ressource, nous verrons **comment créer et manipuler des tableaux en
 
 **Commençons !**
 
-![Fruits](images/fruits.png)
+![](images/fruits.png)
 
 ## C'est quoi un tableau ?
 
@@ -123,11 +123,11 @@ Comme nous l'avons appris dans les cours précédents, **un tableau est un type 
 
 Ces **méthodes sont des fonctions** **que nous pouvons utiliser pour manipuler** les tableaux.
 
-![Tableau](images/tableau.png)
+![](images/tableau.png)
 
 ### Ajouter un élément à un tableau
 
-![méthodes ajout element](images/push-method.png)
+![](images/push-method.png)
 
 #### Push
 
@@ -187,7 +187,7 @@ animals.unshift("Cat");
 
 ### Supprimer un élément du tableau
 
-![Supprimer du tableau](images/pop-method.png)
+![](images/pop-method.png)
 
 #### Pop
 
@@ -253,14 +253,14 @@ animals.shift();
 
 Une bonne ressource qui explique ce qu'est un tableau en Javascript
 
-[Lien vers la ressource](https://javascript.info/array)
+[https://javascript.info/array](https://javascript.info/array)
 {:.alert-info}
 
 **MDN - Array**
 
 Tu pourras découvrir ici l'intégralité des méthodes disponibles pour manipuler les tableaux
 
-[Lien vers la ressource](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 {:.alert-info}
 
 ## Challenge
@@ -354,10 +354,3 @@ console.log(airSigns[0] !== "♓︎" ? "Good Answer ✅" : "Wrong Answer ❌");
 // the line below is for testing, don't touch it :)
 console.log(waterSigns[0] === "♋" ? "Good Answer ✅" : "Wrong Answer ❌");
 ```
-
-Poste ton code en solution.
-
-### Critères d'acceptation
-
-- [ ] La console ne doit pas afficher "Wrong Answer ❌"
-- [ ] Les `console.log` n'ont pas été modifiés
